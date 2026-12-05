@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>إدارة النتائج</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.rtl.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="container mt-5 mb-5">
+        <h2 class="text-center mb-4">نظام إدارة النتائج</h2>
+
+        <div class="card p-4">
+            <div class="mb-3">
+                <label class="form-label">اسم الطالب</label>
+                <input type="text" id="studentName" class="form-control" placeholder="اسم الطالب">
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">تطبيقات برمجة الحاسب</label>
+                <input type="number" id="grade1" class="form-control" placeholder="الدرجة">
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">برمجة متقدمة</label>
+                <input type="number" id="grade2" class="form-control" placeholder="الدرجة">
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">أساليب كمية</label>
+                <input type="number" id="grade3" class="form-control" placeholder="الدرجة">
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">نسبة الحضور</label>
+                <input type="number" id="attendance" class="form-control" placeholder="نسبة الحضور">
+            </div>
+
+            <div id="errorBox" class="alert alert-danger d-none"></div>
+
+            <button id="addStudent" class="btn btn-primary w-100 mb-2">
+                إضافة طالب
+            </button>
+
+            <button id="graceBtn" class="btn btn-secondary w-100">
+                تفعيل لجنة الرأفة
+            </button>
+        </div>
+
+        <div class="card p-3 mt-4">
+            <h5>قائمة الطلاب</h5>
+            <ul id="studentsBox"></ul>
+        </div>
+
+        <div class="card p-3 mt-4">
+            <h5>تقرير لجنة الرأفة</h5>
+            <div id="reportBox">لا يوجد تقرير حتى الآن</div>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
